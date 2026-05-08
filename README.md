@@ -1,4 +1,4 @@
-# Gerenciamento-Alunos.py
+# Gerenciamento Alunos
 
 Projeto desenvolvido em Python para praticar estruturas condicionais, funções e entrada de dados.
 
